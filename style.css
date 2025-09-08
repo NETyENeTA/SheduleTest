@@ -1,0 +1,51 @@
+@import "./normalize.css";
+@import './header.css';
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+}
+
+html {
+  background-color: #e9d8a6;
+}
+
+.subjects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.subject {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+
+  border-radius: 8px;
+  padding: 10px;
+
+  background-color: #ee9b00;
+  color: #bb3e03;
+}
+
+.time-place,
+.time {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.time {
+  border-radius: 8px;
+  padding: 5px 10px;
+
+  background-color: #ca6702;
+}
+
+
+.hidden {
+  display: none;
+}
